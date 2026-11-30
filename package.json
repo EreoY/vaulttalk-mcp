@@ -1,0 +1,51 @@
+{
+  "name": "vaulttalk-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.EreoY/vaulttalk-mcp",
+  "description": "Official CLI setup helper and stdio bridge for the VaultTalk Remote MCP Server (AI meeting notes, Thai & multilingual transcription, Action Cards).",
+  "type": "module",
+  "bin": {
+    "vaulttalk-mcp": "./bin/vaulttalk-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/bridge.mjs",
+    "./setup": "./src/setup.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "vaulttalk",
+    "meeting-notes",
+    "ai-meeting-assistant",
+    "thai-transcription",
+    "speech-to-text",
+    "chatgpt-mcp",
+    "claude-mcp",
+    "cursor-mcp",
+    "action-cards"
+  ],
+  "author": "VaultTalk (EreoY)",
+  "license": "MIT",
+  "homepage": "https://vaulttalk.fyi/en/mcp-meeting-notes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EreoY/vaulttalk-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EreoY/vaulttalk-mcp/issues"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.EreoY/vaulttalk-mcp",
+  "title": "VaultTalk",
+  "description": "AI meeting notes, Thai & multilingual transcription, and Kanban Action Cards via Remote MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vaulttalk.fyi/en/mcp-meeting-notes",
+  "repository": {
+    "url": "https://github.com/EreoY/vaulttalk-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://vaulttalk.fyi/logo-icon-square.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vaulttalk.fyi/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "vaulttalk-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "VAULTTALK_MCP_TOKEN",
+          "description": "Optional Personal MCP Token (vt_mcp_...) for headless/CI Bearer auth. Leave unset to sign in via browser OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
