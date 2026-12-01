@@ -5,7 +5,7 @@
   "description": "Official CLI setup helper and stdio bridge for the VaultTalk Remote MCP Server (AI meeting notes, Thai & multilingual transcription, Action Cards).",
   "type": "module",
   "bin": {
-    "vaulttalk-mcp": "./bin/vaulttalk-mcp.mjs"
+    "vaulttalk-mcp": "bin/vaulttalk-mcp.mjs"
   },
   "exports": {
     ".": "./src/bridge.mjs",
