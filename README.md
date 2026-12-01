@@ -2,6 +2,8 @@
 
 [![Website](https://img.shields.io/badge/Website-vaulttalk.fyi-F04E3D)](https://vaulttalk.fyi/)
 [![MCP Endpoint](https://img.shields.io/badge/Remote%20MCP-Streamable%20HTTP-242722)](https://vaulttalk.fyi/en/mcp-meeting-notes)
+[![npm version](https://img.shields.io/npm/v/vaulttalk-mcp)](https://www.npmjs.com/package/vaulttalk-mcp)
+[![Glama MCP Server](https://glama.ai/mcp/servers/EreoY/vaulttalk-mcp/badges/score.svg)](https://glama.ai/mcp/servers/EreoY/vaulttalk-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 Connect **ChatGPT**, **Claude**, **Gemini**, **Cursor**, **Claude Code**, **Codex**, **VS Code**, and **Windsurf** directly to your **VaultTalk** AI meeting transcripts, summaries, project folders, and Kanban Action Cards via **Model Context Protocol (MCP)**.
